@@ -1,0 +1,8 @@
+---
+- name: Software Deploy
+  hosts: all
+  tasks:
+    - name: Chocolatey install karo
+      win_chocolatey:
+        name: "{{ software_name }}"
+        state: present
