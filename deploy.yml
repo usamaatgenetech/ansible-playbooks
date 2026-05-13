@@ -1,6 +1,8 @@
 ---
 - name: Software Deploy
   hosts: all
+  collections:
+    - ansible.windows
   tasks:
     - name: Chocolatey install karo
       win_chocolatey:
